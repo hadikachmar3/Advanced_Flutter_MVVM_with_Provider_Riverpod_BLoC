@@ -5,7 +5,7 @@
 - [Provider MVVM Final Code](https://github.com/hadikachmar3/Advanced_Flutter_MVVM_with_Provider_Riverpod_BLoC/tree/provider_mvvm_final_code)
 - [BLoC MVVM Final Code](https://github.com/hadikachmar3/Advanced_Flutter_MVVM_with_Provider_Riverpod_BLoC/tree/bloc_mvvm_final_code)
 
-## [Visit course 🔗](https://www.udemy.com/instructor/course/6121723/manage/basics/)
+## [Visit course 🔗](https://www.udemy.com/course/advanced-flutter-mvvm-with-provider-riverpod-bloc/)
 ## [Sale Coupons 🔗](https://discord.gg/gycactGhKH)
 ![Course Thumbnail](https://github.com/hadikachmar3/Movies_app_flutter_course_SM/blob/setstate_mvvm/State%20Managements%20-%20Local%20State%20Management%20vs%20Global%20State%20Management.jpg)
 
